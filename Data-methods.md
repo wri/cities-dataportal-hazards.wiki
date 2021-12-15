@@ -38,6 +38,6 @@ Suppose that for any particular climate indicator, for any given geographical lo
 
 # Datasets
 |Dataset|Provider|URL|GEE URL|Data description|Temporal availability|Spatial resolution|Variables|Uses|
-|-------|------|----------------|-----------------|------|
+|-------|--------|---|-------|----------------|---------------------|------------------|---------|----|
 |NEX-GDDP|NASA|https://www.nccs.nasa.gov/services/data-collections/land-based-products/nex-gddp|https://developers.google.com/earth-engine/datasets/catalog/NASA_NEX-GDDP|downscaled GCM CMIP5 ensembles|daily 1950-2099|0.25deg (~25km)|tasmax, tasmin, pr|temp and precip indicators|
 |ERA5-daily|ECMWF|https://www.ecmwf.int/en/forecasts/datasets/reanalysis-datasets/era5|https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_DAILY|reanalyzed satellite observations|daily 1950-present|0.25deg (~25km)|tasmax, tasmin, pr|historical temp and precip indicators for Bayesian calculation|

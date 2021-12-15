@@ -41,3 +41,5 @@ Suppose that for any particular climate indicator, for any given geographical lo
 |-------|--------|---|-------|----------------|---------------------|------------------|---------|----|
 |NEX-GDDP|NASA|https://www.nccs.nasa.gov/services/data-collections/land-based-products/nex-gddp|https://developers.google.com/earth-engine/datasets/catalog/NASA_NEX-GDDP|downscaled GCM CMIP5 ensembles|daily 1950-2099|0.25deg (~25km)|tasmax, tasmin, pr|temp and precip indicators|
 |ERA5-daily|ECMWF|https://www.ecmwf.int/en/forecasts/datasets/reanalysis-datasets/era5|https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_DAILY|reanalyzed satellite observations|daily 1950-present|0.25deg (~25km)|tasmax, tasmin, pr|historical temp and precip indicators for Bayesian calculation|
+|Aqueduct Floods|WRI|https://www.wri.org/applications/aqueduct/floods/||modeled inundation depths|historical, 2030, 2050, 2080|30" × 30"|inundation depth|flooding indicators|
+|LHASA landslide susceptibility map|NASA|https://gpm.nasa.gov/landslides/projects.html#LHASA||landslide risk based on topography and substrate material|static|30" × 30"|numerical risk score|landslide indicator|

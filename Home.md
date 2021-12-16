@@ -1,1 +1,3 @@
-Welcome to the cities-dataportal wiki!
+This documentation describes the methods underlying a prototype climate-hazard data tool to be added to the Data Portal for Cities.
+
+The [Data Portal for Cities](https://dataportalforcities.org), a project of [WRI](https://wri.org) and the [Global Covenant of Mayors](https://globalcovenantofmayors.org), provides city-level decision-makers with the data they need for effective climate action planning. The Data Portal currently provides the sector-disaggregated energy-consumption and waste-production data necessary for producing GHG inventories in preparation for climate change mitigation planning. Addition of the hazard prototype, along with a hazard-exposure tool in parallel development, will allow the Data Portal also to support cities in climate resilience planning.
